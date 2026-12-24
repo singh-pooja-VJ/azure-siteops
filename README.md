@@ -143,8 +143,11 @@ resources associated with the SiteOps environment.
 Established a dedicated management scope for future
 Azure infrastructure deployments.
 
----
+### Implementation Screenshot
 
+![Azure Resource Group and Tags](Screenshots/01-resource-group.png)
+
+---
 ## 02. Cost Management and Budget Alerts
 
 ### Objective
@@ -185,6 +188,10 @@ deployment and testing.
 
 Established cost visibility and automated email
 notification rules for the Azure lab environment.
+
+### Implementation Screenshot
+
+![Azure Budget and Cost Alerts](Screenshots/02-budget-configuration.png)
 
 ### Operational Considerations
 
