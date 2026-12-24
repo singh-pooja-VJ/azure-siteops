@@ -1,2 +1,227 @@
-# azure-siteops
-A hands-on Azure infrastructure project simulating enterprise IT operations, covering networking, compute, storage, identity, security, monitoring, cost management and automation.
+# Azure SiteOps — Cloud Infrastructure and IT Operations
+
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Status](https://img.shields.io/badge/Status-In_Progress-orange)
+![Environment](https://img.shields.io/badge/Environment-Lab-green)
+
+## Project Overview
+
+Azure SiteOps is a hands-on cloud infrastructure project
+designed to simulate the IT operations of a manufacturing
+organization using Microsoft Azure.
+
+The project demonstrates how cloud infrastructure can
+support day-to-day IT operations, improve security,
+centralize incident documentation and optimize operational
+costs.
+
+This project follows an incremental implementation
+approach, beginning with Azure fundamentals and gradually
+expanding into cloud administration, automation, security
+and architecture.
+
+## Business Scenario
+
+NorthStar Manufacturing is a fictional manufacturing
+company operating a production facility and warehouse
+in Toronto, Canada.
+
+The organization relies on on-premises infrastructure,
+employee workstations, network equipment, barcode scanners
+and shared IT resources.
+
+The IT department is evaluating Microsoft Azure to address
+the following operational challenges.
+
+- Decentralized storage of IT incident reports
+- Risk of accidental data deletion
+- Limited infrastructure monitoring
+- Inconsistent access management
+- Limited visibility into infrastructure costs
+- Manual infrastructure management
+
+## Project Objectives
+
+- Design a scalable Azure infrastructure environment.
+- Implement resource organization and governance.
+- Establish cloud cost monitoring and budget alerts.
+- Configure virtual networking and network security.
+- Deploy and manage cloud compute resources.
+- Implement secure cloud storage.
+- Configure identity and access management.
+- Monitor infrastructure performance and availability.
+- Simulate and troubleshoot IT infrastructure incidents.
+- Document implementation procedures and technical decisions.
+
+## Project Information
+
+| Attribute | Details |
+|---|---|
+| Cloud Provider | Microsoft Azure |
+| Primary Region | Canada Central |
+| Environment | Development / Lab |
+| Industry Scenario | Manufacturing |
+| Deployment Method | Azure Portal |
+| Current Phase | Azure Fundamentals |
+| Project Status | In Progress |
+| Author | Pooja Singh |
+
+## Implementation Progress
+
+### Phase 1 — Azure Fundamentals
+
+- [x] Resource group creation
+- [x] Resource naming conventions
+- [x] Resource tagging
+- [x] Cost management and budget configuration
+- [x] Actual and forecasted cost alerts
+- [x] GitHub repository creation
+- [ ] Architecture diagram
+- [ ] Azure Virtual Network
+- [ ] Subnet configuration
+- [ ] Network Security Groups
+- [ ] Linux Virtual Machine deployment
+- [ ] Azure Storage Account
+- [ ] Azure Blob Storage
+- [ ] Microsoft Entra ID and Azure RBAC
+- [ ] Resource locks and governance
+- [ ] Data protection and recovery
+- [ ] Azure Monitor
+- [ ] Infrastructure troubleshooting
+- [ ] Cost optimization and resource cleanup
+
+---
+
+## 01. Resource Group and Governance
+
+### Objective
+
+Establish a centralized management scope for Azure
+resources associated with the SiteOps environment.
+
+### Configuration
+
+| Property | Value |
+|---|---|
+| Resource Group | rg-siteops-dev-cc-01 |
+| Location | Canada Central |
+| Environment | Lab |
+
+### Resource Naming Convention
+
+`rg-siteops-dev-cc-01`
+
+| Component | Description |
+|---|---|
+| rg | Resource Group |
+| siteops | Project Name |
+| dev | Development Environment |
+| cc | Canada Central |
+| 01 | Resource Instance Number |
+
+### Resource Tags
+
+| Tag Name | Value |
+|---|---|
+| Project | SiteOps |
+| Environment | Lab |
+| Owner | LabUser |
+
+### Design Decisions
+
+- Created a dedicated resource group to simplify resource
+  management and lifecycle operations.
+- Selected Canada Central to align the lab with the
+  organization's Canadian location.
+- Implemented a consistent naming convention to improve
+  resource identification.
+- Applied resource tags to support ownership tracking,
+  governance and cost allocation.
+
+### Outcome
+
+Established a dedicated management scope for future
+Azure infrastructure deployments.
+
+---
+
+## 02. Cost Management and Budget Alerts
+
+### Objective
+
+Establish proactive cost monitoring and minimize
+unexpected cloud expenditure during infrastructure
+deployment and testing.
+
+### Budget Configuration
+
+| Property | Value |
+|---|---|
+| Budget Name | budget-siteops-dev |
+| Scope | rg-siteops-dev-cc-01 |
+| Monthly Budget | CAD $1.00 |
+| Reset Period | Monthly |
+| Notification Method | Email |
+
+### Alert Configuration
+
+| Alert Type | Threshold | Trigger Amount |
+|---|---|---|
+| Actual Cost | 50% | CAD $0.50 |
+| Actual Cost | 80% | CAD $0.80 |
+| Actual Cost | 100% | CAD $1.00 |
+| Forecasted Cost | 100% | CAD $1.00 |
+
+### Design Decisions
+
+- Configured a resource-group-level budget to track
+  project-specific expenditure.
+- Implemented multiple alert thresholds to provide
+  early visibility into spending.
+- Configured forecasted cost alerts to identify potential
+  budget overruns.
+
+### Outcome
+
+Established cost visibility and automated email
+notification rules for the Azure lab environment.
+
+### Operational Considerations
+
+Azure budgets provide cost notifications and do not
+automatically stop resources or enforce a spending limit.
+
+Billable resources will be reviewed and removed after
+testing to minimize unnecessary costs.
+
+---
+
+## Future Enhancements
+
+- Azure administration using Azure CLI and PowerShell
+- Infrastructure as Code using Bicep and Terraform
+- Advanced monitoring using Log Analytics and KQL
+- Cloud security and identity management
+- CI/CD pipelines using GitHub Actions
+- Containerization using Docker and Kubernetes
+- High availability and disaster recovery architecture
+
+---
+
+## Project Disclaimer
+
+This is a personal learning and portfolio project
+conducted in a dedicated Azure lab environment.
+
+All business scenarios and operational data are fictional.
+No confidential employer information or production
+infrastructure is used.
+
+## Author
+
+**Pooja Singh**
+
+IT Infrastructure Specialist | Azure Cloud Engineering
+
+- [LinkedIn](https://www.linkedin.com/in/poojasingh25/)
+- [GitHub](https://github.com/singh-pooja-VJ)
