@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" compressed="false">
   <diagram name="SiteOps • Phase 1" id="siteops">
-    <mxGraphModel dx="1684" dy="1214" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="1487" dy="1214" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -151,7 +151,7 @@
         <mxCell id="cell48" parent="snet-app" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#102F4C;" value="nsg-app" vertex="1">
           <mxGeometry height="21" width="149" x="61" y="83.5" as="geometry" />
         </mxCell>
-        <mxCell id="cell49" parent="snet-app" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#475E73;" value="&#x9;Planned security rules" vertex="1">
+        <mxCell id="cell49" parent="snet-app" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#475E73;" value="&#x9;SSH from snet-mgmt only" vertex="1">
           <mxGeometry height="19" width="151" x="61" y="104.5" as="geometry" />
         </mxCell>
         <mxCell id="cell50" parent="snet-app" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiMwMDY3QjMiIHN0cm9rZS13aWR0aD0iMi4xNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSIyIiB5PSI0IiB3aWR0aD0iMjgiIGhlaWdodD0iMTkiIHJ4PSIyIi8+PHBhdGggZD0iTTE2IDIzdjVtLTcgMGgxNE04IDEwbDQgNC00IDRtOC0xaDYiLz48L2c+PC9zdmc+;" value="" vertex="1">
@@ -187,7 +187,7 @@
         <mxCell id="cell60" parent="snet-mgmt" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=15;fontStyle=1;fontColor=#102F4C;" value="nsg-mgmt" vertex="1">
           <mxGeometry height="21" width="149" x="61" y="83.5" as="geometry" />
         </mxCell>
-        <mxCell id="cell61" parent="snet-mgmt" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#475E73;" value="Planned security rules" vertex="1">
+        <mxCell id="cell61" parent="snet-mgmt" style="text;html=0;align=left;verticalAlign=middle;whiteSpace=nowrap;spacing=0;spacingLeft=0;spacingRight=0;strokeColor=none;fillColor=none;fontFamily=Arial;fontSize=13;fontStyle=0;fontColor=#475E73;" value="Block new traffic from app" vertex="1">
           <mxGeometry height="19" width="151" x="61" y="104.5" as="geometry" />
         </mxCell>
         <mxCell id="cell62" parent="snet-mgmt" style="shape=image;imageAspect=1;aspect=fixed;image=data:image/svg+xml,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgdmlld0JveD0iMCAwIDMyIDMyIj48ZyBmaWxsPSJub25lIiBzdHJva2U9IiM1MDZDODYiIHN0cm9rZS13aWR0aD0iMi4xNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cmVjdCB4PSI1IiB5PSIxMyIgd2lkdGg9IjIyIiBoZWlnaHQ9IjE2IiByeD0iMyIvPjxwYXRoIGQ9Ik05IDEzVjlhNyA3IDAgMCAxIDE0IDB2NE0xNiAxOXY0Ii8+PC9nPjwvc3ZnPg==;" value="" vertex="1">
