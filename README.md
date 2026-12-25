@@ -66,6 +66,17 @@ the following operational challenges.
 | Project Status | In Progress |
 | Author | Pooja Singh |
 
+## Solution Architecture
+
+The following diagram illustrates the Azure SiteOps
+infrastructure, including deployed resources and
+planned components.
+
+![Azure SiteOps Architecture](Architecture/azure-siteops-architecture.png)
+
+[View editable architecture diagram](Architecture/Azure-SiteOps-Architecture.drawio)
+
+---
 ## Implementation Progress
 
 ### Phase 1 — Azure Fundamentals
@@ -76,9 +87,9 @@ the following operational challenges.
 - [x] Cost management and budget configuration
 - [x] Actual and forecasted cost alerts
 - [x] GitHub repository creation
-- [ ] Architecture diagram
-- [ ] Azure Virtual Network
-- [ ] Subnet configuration
+- [x] Architecture diagram
+- [x] Azure Virtual Network
+- [x] Subnet configuration
 - [ ] Network Security Groups
 - [ ] Linux Virtual Machine deployment
 - [ ] Azure Storage Account
@@ -200,6 +211,69 @@ automatically stop resources or enforce a spending limit.
 
 Billable resources will be reviewed and removed after
 testing to minimize unnecessary costs.
+
+---
+## 03. Virtual Network and Subnet Configuration
+
+### Objective
+
+Establish a private Azure network to support application
+workloads and future infrastructure management services.
+
+### Virtual Network Configuration
+
+| Property | Value |
+|---|---|
+| Virtual Network | vnet-siteops-dev-cc-01 |
+| Resource Group | rg-siteops-dev-cc-01 |
+| Region | Canada Central |
+| Address Space | 10.10.0.0/16 |
+| Total IP Addresses | 65,536 |
+| Subnets | 2 |
+| DNS | Azure-provided DNS |
+
+### Subnet Configuration
+
+| Subnet | Address Range | Available IPs | Purpose |
+|---|---|---|---|
+| snet-app | 10.10.1.0/24 | 251 | Application workloads |
+| snet-mgmt | 10.10.2.0/24 | 251 | Future management services |
+
+### Design Decisions
+
+- Selected a /16 address space to accommodate future
+  infrastructure expansion.
+- Created separate subnets for application and
+  management workloads.
+- Allocated a /24 address range to each subnet.
+- Enabled private subnets to prevent default outbound
+  internet access.
+- Reserved the management subnet for future
+  administrative resources.
+
+### IP Address Planning
+
+Each /24 subnet contains 256 IP addresses.
+Azure reserves five IP addresses per subnet,
+leaving 251 usable IP addresses.
+
+### Outcome
+
+Successfully deployed an Azure Virtual Network with
+two private, non-overlapping subnets.
+
+Network Security Groups will be configured in the
+next implementation stage to control network traffic.
+
+### Implementation Screenshots
+
+#### Virtual Network Overview
+
+![Azure Virtual Network](Screenshots/03-virtual-network.png)
+
+#### Subnet Configuration
+
+![Azure Subnet Configuration](Screenshots/04-subnet-configuration.png)
 
 ---
 
