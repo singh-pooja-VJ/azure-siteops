@@ -90,7 +90,7 @@ planned components.
 - [x] Architecture diagram
 - [x] Azure Virtual Network
 - [x] Subnet configuration
-- [ ] Network Security Groups
+- [x] Network Security Groups
 - [ ] Linux Virtual Machine deployment
 - [ ] Azure Storage Account
 - [ ] Azure Blob Storage
@@ -262,8 +262,8 @@ leaving 251 usable IP addresses.
 Successfully deployed an Azure Virtual Network with
 two private, non-overlapping subnets.
 
-Network Security Groups will be configured in the
-next implementation stage to control network traffic.
+Both subnets are associated with dedicated Network
+Security Groups to control network traffic.
 
 ### Implementation Screenshots
 
@@ -274,6 +274,90 @@ next implementation stage to control network traffic.
 #### Subnet Configuration
 
 ![Azure Subnet Configuration](Screenshots/04-subnet-configuration.png)
+
+---
+## 04. Network Security Groups and Traffic Control
+
+### Objective
+
+Implement network segmentation and restrict unauthorized
+access between application and management workloads.
+
+### Network Security Group Configuration
+
+| NSG | Associated Subnet | Address Range |
+|---|---|---|
+| nsg-app | snet-app | 10.10.1.0/24 |
+| nsg-mgmt | snet-mgmt | 10.10.2.0/24 |
+
+### Application Subnet — Inbound Security Rules
+
+| Priority | Rule Name | Source | Port | Action |
+|---|---|---|---|---|
+| 100 | Allow-SSH-From-Mgmt | 10.10.2.0/24 | TCP 22 | Allow |
+| 200 | Deny-SSH-From-Others | Any | TCP 22 | Deny |
+
+Destination subnet: `10.10.1.0/24`
+
+### Management Subnet — Inbound Security Rules
+
+| Priority | Rule Name | Source | Port | Action |
+|---|---|---|---|---|
+| 200 | Deny-App-To-Mgmt | 10.10.1.0/24 | Any | Deny |
+
+Destination subnet: `10.10.2.0/24`
+
+### Security Design Decisions
+
+- Assigned a dedicated NSG to each subnet.
+- Restricted SSH access to the management subnet
+  as the permitted source.
+- Denied SSH connections from all other sources.
+- Blocked new connections initiated by application
+  workloads toward the management subnet.
+- Retained Azure's default security rules.
+- Used rule priorities to enforce specific exceptions
+  before broader deny rules.
+
+### Technical Concepts Applied
+
+- Network segmentation
+- Least privilege
+- Stateful traffic filtering
+- Inbound and outbound traffic
+- Security rule priorities
+- TCP/IP and SSH port configuration
+
+### Outcome
+
+Configured two Network Security Groups and three
+custom inbound security rules.
+
+The configuration restricts administrative SSH access
+and reduces the risk of unauthorized connections
+from application workloads to management resources.
+
+### Validation Status
+
+- [x] Network Security Groups created
+- [x] Subnet associations verified
+- [x] Custom security rules configured
+- [x] Security rule priorities reviewed
+- [ ] Connectivity testing with deployed workloads
+
+### Implementation Screenshots
+
+#### Network Security Group Associations
+
+![NSG Associations](Screenshots/05-nsg-association.png)
+
+#### Management Subnet Security Rules
+
+![Management NSG Rules](Screenshots/06-nsg-management-inbound-rules.png)
+
+#### Application Subnet Security Rules
+
+![Application NSG Rules](Screenshots/07-nsg-application-inbound-rules.png)
 
 ---
 
